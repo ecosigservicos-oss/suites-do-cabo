@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suítes do Cabo | Arraial do Cabo - RJ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          colors: {
+            ocean: '#0B4F6C',
+            sand: '#F7F5F0',
+            gold: '#C29B61',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-sand text-slate-800 antialiased">
+
+  <!-- CONFIGURAÇÃO RÁPIDA (Back-end: substitua aqui os links reais) -->
+  <script>
+    const CONFIG = {
+      whatsapp: "5522999999999", // Coloque o número real das Suítes do Cabo
+      hqbedsUrl: "https://hqbeds.com.br/", // Cole aqui o link exato da reserva no hqbeds
+      mapsUrl: "https://www.google.com/maps/place/Su%C3%ADtes+do+Cabo/@-22.976628,-42.023888,1038m/data=!3m2!1e3!4b1!4m9!3m8!1s0x971971f06be6cf:0xcf54a7eb70292bae!5m2!4m1!1i2!8m2!3d-22.976628!4d-42.023888!16s%2Fg%2F11jz9xxppb"
+    };
+  </script>
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/85 backdrop-blur-md border-b border-slate-200/60">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <div>
+        <a href="#" class="font-serif text-xl font-bold text-ocean leading-none block">Suítes do Cabo</a>
+        <span class="text-[10px] tracking-[0.2em] uppercase text-slate-500">Arraial do Cabo • RJ</span>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#suites" class="hover:text-ocean transition">Suítes</a>
+        <a href="#avaliacoes" class="hover:text-ocean transition">Avaliações</a>
+        <a href="#localizacao" class="hover:text-ocean transition">Localização</a>
+      </nav>
+      <a href="#reservar" class="bg-ocean text-white text-sm font-medium px-4 py-2 rounded-full hover:bg-sky-900 transition">
+        Reservar
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative pt-24 pb-20 md:pt-32 md:pb-28 bg-ocean text-white overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80"
+         alt="Arraial do Cabo" class="absolute inset-0 w-full h-full object-cover opacity-30" />
+    <div class="relative max-w-4xl mx-auto px-4 text-center">
+      <span class="inline-flex items-center gap-2 bg-white/15 backdrop-blur px-4 py-1.5 rounded-full text-xs font-medium tracking-wide mb-6">
+        ⭐ 4,9 no Google • 86 avaliações
+      </span>
+      <h1 class="font-serif text-4xl md:text-6xl font-bold leading-tight mb-5">
+        Seu refúgio confortável em Arraial do Cabo
+      </h1>
+      <p class="text-base md:text-lg text-slate-100 max-w-2xl mx-auto mb-8">
+        Suítes acolhedoras, ótima localização e reserva direta com agilidade. Aproveite o melhor do Caribe Brasileiro.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+        <a id="btnHeroReserva" href="#" target="_blank"
+           class="w-full sm:w-auto bg-gold hover:bg-amber-600 text-white font-semibold px-7 py-3.5 rounded-full shadow-lg transition">
+          Ver disponibilidade (hqbeds)
+        </a>
+        <a id="btnHeroWhats" href="#" target="_blank"
+           class="w-full sm:w-auto bg-[#25D366] hover:bg-emerald-600 text-white font-semibold px-7 py-3.5 rounded-full shadow-lg transition">
+          Falar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Diferenciais -->
+  <section class="max-w-6xl mx-auto px-4 -mt-8 relative z-10">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="bg-white rounded-2xl p-5 shadow-md border border-slate-100 text-center">
+        <div class="text-ocean font-semibold mb-1">Localização privilegiada</div>
+        <p class="text-sm text-slate-600">Fácil acesso às principais praias e passeios de barco de Arraial.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-5 shadow-md border border-slate-100 text-center">
+        <div class="text-ocean font-semibold mb-1">Reserva rápida e segura</div>
+        <p class="text-sm text-slate-600">Consulte datas e tarifas direto no nosso sistema oficial hqbeds.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-5 shadow-md border border-slate-100 text-center">
+        <div class="text-ocean font-semibold mb-1">Atendimento direto</div>
+        <p class="text-sm text-slate-600">Tire dúvidas sobre quartos, horários e dicas da cidade pelo WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Suítes / Galeria -->
+  <section id="suites" class="max-w-6xl mx-auto px-4 py-16 md:py-20">
+    <div class="text-center mb-10">
+      <span class="text-xs font-semibold uppercase tracking-widest text-gold">Acomodações</span>
+      <h2 class="font-serif text-3xl md:text-4xl font-bold text-ocean mt-1">Conheça nossas suítes</h2>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200/70">
+        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=80" alt="Suíte Casal" class="w-full h-56 object-cover">
+        <div class="p-5">
+          <h3 class="font-serif text-xl font-bold text-ocean">Suíte Casal</h3>
+          <p class="text-sm text-slate-600 mt-1 mb-4">Conforto ideal para casais descansarem após um dia de praia.</p>
+          <a href="#reservar" class="text-sm font-semibold text-gold hover:underline">Consultar datas →</a>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200/70">
+        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80" alt="Suíte Tripla" class="w-full h-56 object-cover">
+        <div class="p-5">
+          <h3 class="font-serif text-xl font-bold text-ocean">Suíte Tripla</h3>
+          <p class="text-sm text-slate-600 mt-1 mb-4">Espaço bem planejado para famílias pequenas ou amigos.</p>
+          <a href="#reservar" class="text-sm font-semibold text-gold hover:underline">Consultar datas →</a>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200/70">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80" alt="Ambiente Acolhedor" class="w-full h-56 object-cover">
+        <div class="p-5">
+          <h3 class="font-serif text-xl font-bold text-ocean">Ambiente Completo</h3>
+          <p class="text-sm text-slate-600 mt-1 mb-4">Limpeza impecável, ambiente tranquilo e ótima recepção.</p>
+          <a href="#reservar" class="text-sm font-semibold text-gold hover:underline">Consultar datas →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Avaliações -->
+  <section id="avaliacoes" class="bg-white py-16 border-y border-slate-200/60">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center mb-10">
+        <div class="text-amber-500 text-xl mb-1">★★★★★</div>
+        <h2 class="font-serif text-3xl font-bold text-ocean">Avaliação 4,9 no Google</h2>
+        <p class="text-sm text-slate-600 mt-1">Baseado em 86 avaliações reais de hóspedes em Arraial do Cabo</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-sand p-6 rounded-2xl">
+          <p class="text-sm text-slate-700 italic mb-3">"Atendimento nota 10, tudo muito limpo e bem localizado. Voltaremos com certeza!"</p>
+          <span class="text-xs font-semibold text-ocean">Hóspede verificado • Google</span>
+        </div>
+        <div class="bg-sand p-6 rounded-2xl">
+          <p class="text-sm text-slate-700 italic mb-3">"Suítes super confortáveis e perto de tudo. Ótimo custo-benefício em Arraial."</p>
+          <span class="text-xs font-semibold text-ocean">Hóspede verificado • Google</span>
+        </div>
+        <div class="bg-sand p-6 rounded-2xl">
+          <p class="text-sm text-slate-700 italic mb-3">"Recepção acolhedora e ambiente tranquilo para descansar depois dos passeios."</p>
+          <span class="text-xs font-semibold text-ocean">Hóspede verificado • Google</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Reserva + Localização -->
+  <section id="localizacao" class="max-w-6xl mx-auto px-4 py-16 md:py-20">
+    <div id="reservar" class="bg-ocean text-white rounded-3xl p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-8">
+      <div class="max-w-xl">
+        <h2 class="font-serif text-3xl font-bold mb-3">Pronto para garantir sua estadia?</h2>
+        <p class="text-slate-200 text-sm md:text-base mb-6">
+          Reserve diretamente pelo hqbeds ou chame nossa equipe no WhatsApp. Venha conhecer a Suítes do Cabo em Arraial do Cabo - RJ.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a id="btnCtaMaps" href="#" target="_blank"
+             class="bg-white/15 hover:bg-white/25 text-white text-sm font-medium px-5 py-3 rounded-full transition">
+            Como chegar (Google Maps)
+          </a>
+          <a id="btnCtaReserva" href="#" target="_blank"
+             class="bg-gold hover:bg-amber-600 text-white text-sm font-semibold px-6 py-3 rounded-full transition">
+            Reservar no hqbeds
+          </a>
+        </div>
+      </div>
+      <div class="w-full md:w-72 bg-white/10 backdrop-blur rounded-2xl p-5 text-sm">
+        <div class="font-semibold mb-1">Suítes do Cabo</div>
+        <p class="text-slate-200 text-xs mb-3">Arraial do Cabo - Estado do Rio de Janeiro</p>
+        <a id="btnCtaWhats" href="#" target="_blank"
+           class="block text-center bg-[#25D366] hover:bg-emerald-600 text-white font-semibold py-2.5 rounded-xl transition">
+          Chamar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-center py-6 text-xs text-slate-500 border-t border-slate-200/60">
+    © 2026 Suítes do Cabo • Prévia demonstrativa criada para aprovação
+  </footer>
+
+  <!-- Botão Flutuante WhatsApp -->
+  <a id="btnFloatWhats" href="#" target="_blank" aria-label="WhatsApp"
+     class="fixed bottom-5 right-5 z-50 bg-[#25D366] hover:bg-emerald-600 text-white w-14 h-14 rounded-full shadow-xl flex items-center justify-center transition">
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.21c-.24.68-1.42 1.3-1.96 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1-2.41.26-.29.57-.36.76-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.14.46.12.63-.07.17-.2.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+    </svg>
+  </a>
+
+  <script>
+    const msg = encodeURIComponent("Olá! Vi o site da Suítes do Cabo e gostaria de consultar disponibilidade.");
+    const waLink = `https://wa.me/${CONFIG.whatsapp}?text=${msg}`;
+
+    ["btnHeroWhats", "btnCtaWhats", "btnFloatWhats"].forEach(id => {
+      document.getElementById(id).href = waLink;
+    });
+    ["btnHeroReserva", "btnCtaReserva"].forEach(id => {
+      document.getElementById(id).href = CONFIG.hqbedsUrl;
+    });
+    document.getElementById("btnCtaMaps").href = CONFIG.mapsUrl;
+  </script>
+</body>
+</html>
